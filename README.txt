@@ -1,1 +1,1 @@
-FORD v1.2 - Pentru publicare GitHub Pages. Înlocuiește fișierele din repository cu toate fișierele din acest folder. Nu include date OBD2 live; GPS și microfonul solicită permisiune la utilizare.
+FORD v1.3 pentru GitHub Pages. Înlocuiește fișierele din rădăcina repository-ului cu toate fișierele din această arhivă. Datele introduse se salvează local în browserul iPhone-ului. Diagnoza și controlul real al modulelor necesită hardware compatibil și integrare ulterioară.
